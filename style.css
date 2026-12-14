@@ -1,0 +1,35 @@
+/* 최소 스타일: 글 위주, 본문 폭 제한, 링크색 하나 */
+:root {
+  --text: #1a1a1a;
+  --muted: #666;
+  --link: #1a5fb4;
+  --line: #ddd;
+  --bg: #fff;
+  --todo: #fff3bf;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --text: #e6e6e6; --muted: #9a9a9a; --link: #78aeed; --line: #333; --bg: #161616; --todo: #4a3f00; }
+}
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 2.5rem 1rem 4rem;
+  background: var(--bg);
+  color: var(--text);
+  word-break: keep-all;      /* 한글을 어절 단위로 줄바꿈 */
+  overflow-wrap: break-word;
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+}
+a { color: var(--link); }
+h1 { font-size: 1.7rem; margin: 0; }
+h2 { font-size: 1.1rem; margin: 2.2rem 0 0.6rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.lang { float: right; font-size: 0.9rem; }
+.role { color: var(--muted); margin: 0.2rem 0 0; }
+ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+.pubs li { margin: 0.6rem 0; }
+.muted, footer { color: var(--muted); font-size: 0.9rem; }
+.todo { background: var(--todo); }  /* 채워 넣을 자리: 다 채우면 이 표시가 사라진다 */
+footer { margin-top: 3rem; }
+nav { margin-top: 0.8rem; font-size: 0.95rem; }
+h3 { font-size: 1rem; margin: 1.2rem 0 0.3rem; }
